@@ -1,0 +1,272 @@
+{
+  "company": "Vestas Wind Systems A/S",
+  "sector": "Renewable Energy",
+  "report_year": 2025,
+  "pipeline_version": "v1.0",
+  "model_name": "gpt-6-luna",
+  "extracted_at": "2026-12-14T15:41:30.576846+00:00",
+  "telemetry": {
+    "ingested_pages": [
+      50,
+      51,
+      71,
+      72,
+      73,
+      74,
+      85,
+      86,
+      87,
+      118
+    ],
+    "vlm_pages": [
+      71,
+      72,
+      73,
+      74
+    ],
+    "text_pages": [
+      50,
+      51,
+      85,
+      86,
+      87,
+      118
+    ],
+    "prompt_tokens": 18820,
+    "completion_tokens": 5618,
+    "elapsed_seconds": 34.2,
+    "estimated_cost_usd": 0.004691
+  },
+  "risks": [
+    {
+      "reasoning": "The report identifies geopolitical conflict, trade restrictions, and regulatory shifts as threats that can disrupt operations and weaken project economics. This is primarily a supply-chain risk because the disclosed impacts include supply-chain disruption and higher input costs.",
+      "title": "Geopolitical tensions and regulatory fragmentation",
+      "description": "Conflicts, tariffs, sanctions, export controls, and industrial policies make Vestas’ global operating environment less predictable. Disruption and higher costs may weaken project economics, reduce market volumes, and impair cost efficiency and competitiveness.",
+      "category": "supply_chain",
+      "section": "Corporate governance – Risk management: Main risks",
+      "page": 51,
+      "mitigation_action": "The report states that Vestas monitors global developments, maintains a global and regionalised manufacturing footprint, advocates for policy alignment and compliance, and uses commercial discipline, indexation, and financial hedging. Continue supplier and market scenario planning and diversify critical sourcing where practicable.",
+      "source_quote": "These dynamics may weaken project economics, reduce market volumes, and challenge Vestas’ ability to maintain cost efficiency and competitiveness."
+    },
+    {
+      "reasoning": "The report describes challenges that may prevent projects from meeting specified quality, cost, and timing parameters, with resulting delays, cost overruns, disputes, and margin erosion. This is an operational risk arising from project delivery and execution.",
+      "title": "Project execution delays, overruns, and quality issues",
+      "description": "Production ramp-up delays, quality-control problems, supply-chain disruptions, limited standardisation, and logistical constraints may impair delivery of complex projects. Consequences can include cost overruns, margin erosion, disputes, reputational damage, weaker investor confidence, and reduced ability to win future business.",
+      "category": "operational",
+      "section": "Corporate governance – Risk management: Main risks",
+      "page": 51,
+      "mitigation_action": "The report states that Vestas uses project governance, enhanced planning, alignment between commercial and delivery teams, investment in scalable manufacturing capacity, and close supplier coordination. Continue rigorous project stage-gates, contingency planning, and quality assurance during scale-up.",
+      "source_quote": "Challenges in project execution can lead to delays in delivery, cost overruns, and margin erosion, particularly as offshore projects grow in scale and complexity."
+    },
+    {
+      "reasoning": "The report says cyber attacks could disrupt Vestas, customer operations, and electricity generation, causing economic loss and reputational damage. This is a cyber risk because the threat is directed at digital systems, energy solutions, and infrastructure.",
+      "title": "Cyber attacks on Vestas and energy infrastructure",
+      "description": "Politically or financially motivated actors may target Vestas’ technology, data, operations, and connected energy solutions. A successful attack could interrupt operations or power production, cause outages and physical damage, and result in significant financial losses, legal exposure, and reputational harm.",
+      "category": "cyber",
+      "section": "Corporate governance – Risk management: Main risks",
+      "page": 51,
+      "mitigation_action": "The report describes ongoing cyber-risk management and development of customer cyber security services. It also describes built-in security standards, security operations centres, employee training, and a formal cyber risk management strategy on page 118. Maintain threat monitoring, incident-response readiness, secure-by-design controls, and customer coordination.",
+      "source_quote": "A successful cyber attack on Vestas’ energy solutions and our infrastructures might result in significant economic loss and reputational damage."
+    },
+    {
+      "reasoning": "The report identifies actual negative effects of Vestas’ Scope 1, 2, and 3 emissions on climate, including emissions from its own operations and value chain. This is a climate risk/negative impact because greenhouse gas emissions contribute to climate change and may also expose the company to transition-related costs.",
+      "title": "Greenhouse gas emissions across the value chain",
+      "description": "Vestas reports material negative climate impacts from its own operations and supply chain, with Scope 3 emissions accounting for more than 99 percent of total emissions in 2025. Emissions from purchased goods, transport, fossil fuels, electricity, and district heating contribute to climate change and may increase transition pressure and the cost of meeting climate targets.",
+      "category": "climate",
+      "section": "E1 Climate Change – Impacts, risks, and opportunities",
+      "page": 85,
+      "mitigation_action": "The report states that Vestas has set emission-reduction targets and established a transition plan, including renewable energy in operations, supplier collaboration to reduce Scope 3 emissions, low-emission steel procurement, and tracking progress. Continue implementing and funding the stated decarbonisation levers and monitor target performance.",
+      "source_quote": "The Greenhouse Gas (GHG) emissions from our own operations and supply chain have a material negative impact on the climate."
+    },
+    {
+      "reasoning": "The report identifies fossil-fuel energy consumed during manufacturing, construction, and service as an actual negative impact on climate and resource use. This is a climate risk because continued fossil-fuel dependence contributes to emissions and resource depletion.",
+      "title": "Fossil-fuel energy consumption in own operations",
+      "description": "Energy is consumed in manufacturing turbine components and constructing and servicing wind parks, with own-operation consumption relying in part on fossil fuels. This depletes resources and creates emissions that negatively affect the climate, while also making progress toward the company’s emissions goals more difficult.",
+      "category": "climate",
+      "section": "E1 Climate Change – Impacts, risks, and opportunities",
+      "page": 85,
+      "mitigation_action": "The report states that Vestas is transitioning its own operations to renewable energy and reducing reliance on fossil fuels. Continue energy-efficiency improvements, renewable electricity and heating deployment, and electrification of equipment and vehicles.",
+      "source_quote": "Energy consumption in our own operations relies on fossil fuels, leading to resource depletion and emissions that negatively impact the climate."
+    },
+    {
+      "reasoning": "The report identifies financial transition risks from carbon taxes and tariffs that can raise the cost of GHG-intensive materials. This is a financial risk because costs may increase if Vestas cannot pass them through or transition quickly enough.",
+      "title": "Carbon taxes and tariffs increasing material costs",
+      "description": "Carbon taxes and tariffs may raise the price of steel and other GHG-intensive materials, increasing the cost of producing wind turbines. If Vestas cannot distribute those costs along the value chain or transition to low-carbon alternatives quickly enough, its cost base and margins may be affected.",
+      "category": "financial",
+      "section": "E1 Climate Change – Impacts, risks, and opportunities",
+      "page": 85,
+      "mitigation_action": "The report describes collaboration with suppliers to develop and commercialise low-emission steel and broader supply-chain decarbonisation. Continue supplier contracting and sourcing diversification, evaluate cost pass-through and indexation mechanisms, and accelerate viable low-carbon material alternatives.",
+      "source_quote": "If we cannot distribute these costs along our value chain or transition to low-carbon alternatives fast enough, our cost base may be impacted."
+    },
+    {
+      "reasoning": "The report explicitly recognises water stress and extreme rainfall as physical climate risks that may affect operations across the value chain, although it does not expect material asset damage or delay. This is a climate risk because it relates to acute and chronic physical climate hazards.",
+      "title": "Physical climate hazards affecting operations",
+      "description": "Water stress and extreme rainfall may affect operations across Vestas’ value chain. The report says these impacts are not currently expected to materially delay or damage assets, but future climate patterns and related analysis remain uncertain.",
+      "category": "climate",
+      "section": "E1 Climate Change – Resilience analysis",
+      "page": 86,
+      "mitigation_action": "The report states that Vestas has organisational and strategic priorities to address exposed acute and chronic climate risks. Maintain site-level climate vulnerability assessments, business-continuity plans, and appropriate water and flood resilience measures.",
+      "source_quote": "While physical risks like water stress and extreme rainfall may impact operations across our value chain, the impact is not expected to materially delay or damage assets"
+    },
+    {
+      "reasoning": "The report states that aligning operations with ambitious climate targets and mitigating carbon-tax and tariff impacts requires significant investment, and that some necessary solutions remain technically or commercially immature. These are financial and operational risks to executing the transition plan.",
+      "title": "Climate transition investment and technology readiness",
+      "description": "Achieving climate targets and limiting financial impacts from carbon taxes and tariffs requires significant investment. Some required solutions are not yet technically or commercially mature, which could slow implementation, increase costs, or make targets harder to achieve.",
+      "category": "financial",
+      "section": "E1 Climate Change – Resilience analysis",
+      "page": 86,
+      "mitigation_action": "The report states that Vestas is making necessary investments and mitigation actions and has allocated CAPEX and OPEX to its transition plan. Continue staged investment appraisal, technology pilots, and monitoring of solution maturity and target progress.",
+      "source_quote": "However, aligning our own operations with ambitious climate targets and mitigating financial impacts from carbon taxes and tariffs requires significant investments, and some necessary solutions are still immature from a technical or commercial perspective."
+    },
+    {
+      "reasoning": "The report says the wind industry may struggle to meet global climate targets without supportive political action, creating uncertainty for the policy conditions on which the business outlook depends. This is a regulatory risk because it concerns the presence or absence of enabling policies.",
+      "title": "Insufficient supportive climate and energy policies",
+      "description": "Vestas’ business outlook depends partly on political action and supportive policies. If those conditions are absent, the industry may struggle to meet global climate targets, potentially affecting market development and the company’s plans.",
+      "category": "regulatory",
+      "section": "E1 Climate Change – Resilience analysis",
+      "page": 86,
+      "mitigation_action": "The report states that Vestas has strategic priorities and mitigating actions in place and elsewhere describes proactive policy advocacy. Continue policy engagement and scenario planning for changes or delays in supportive measures.",
+      "source_quote": "Our business outlook also depends on political action; without supportive policies, our industry may struggle to meet global climate targets."
+    },
+    {
+      "reasoning": "The report explicitly labels climate-change impacts on biodiversity as an actual negative impact caused by emissions from the supply chain. This is an environmental impact risk because emissions associated with extraction, production, and transportation of raw materials and products negatively affect biodiversity and ecosystems.",
+      "title": "Climate-related harm to biodiversity and ecosystems",
+      "description": "Greenhouse gas emissions originating in the supply chain from extraction, production, and transportation of raw materials and products negatively affect biodiversity and ecosystems. This impact extends upstream across the value chain.",
+      "category": "climate",
+      "section": "E4 Biodiversity and ecosystems – Impacts on people and environment",
+      "page": 72,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: reduce value-chain emissions, assess biodiversity dependencies and impacts in sourcing regions, and work with suppliers to avoid or minimise ecosystem damage.",
+      "source_quote": "The GHG emissions originating in our supply chain from the extraction, production and transportation of raw materials and products have a negative impact on biodiversity and ecosystems"
+    },
+    {
+      "reasoning": "The report identifies non-recyclable turbine materials as an actual negative environmental impact because they may be landfilled or incinerated and increase demand for virgin materials. This is an operational and resource-use risk associated with product end-of-life and circularity.",
+      "title": "Non-recyclable turbine materials and end-of-life waste",
+      "description": "Non-recyclable materials in turbines may be landfilled or incinerated, increasing the need for virgin materials. This creates environmental harm and may increase waste-management and material-sourcing burdens.",
+      "category": "operational",
+      "section": "E5 Circular economy and resource use – Impacts on people and environment",
+      "page": 72,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: design for recyclability, develop reuse and recycling routes for turbine components and blades, and collaborate with waste processors to reduce landfill and incineration.",
+      "source_quote": "Non-recyclable materials in turbines might be landfilled or incinerated and increase the need for virgin materials, which has a negative impact on the environment."
+    },
+    {
+      "reasoning": "The report identifies extraction and production of materials needed for turbines as an actual negative impact on the environment. This is a supply-chain risk because the impact arises upstream from sourcing and production of raw materials.",
+      "title": "Environmental impacts from raw-material extraction",
+      "description": "Extraction and production of metals and other raw materials required for turbines negatively affect the environment. The impact arises upstream and may be associated with resource depletion and environmental damage in supplier regions.",
+      "category": "supply_chain",
+      "section": "E5 Circular economy and resource use – Impacts on people and environment",
+      "page": 72,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: apply responsible-sourcing due diligence, assess high-impact materials and sourcing locations, increase recycled or lower-impact material use, and engage suppliers on environmental performance.",
+      "source_quote": "Extraction and production of metals and other raw materials has a negative impact on the climate and the environment."
+    },
+    {
+      "reasoning": "The report identifies waste generated in Vestas’ own operations as an actual negative environmental impact. This is an operational risk because it arises from company activities and creates environmental burdens from waste handling and disposal.",
+      "title": "Waste generation in own operations",
+      "description": "Waste generated in Vestas’ own operations has a negative impact on the environment. Inadequate prevention, segregation, reuse, or disposal practices could increase that impact and associated operational burdens.",
+      "category": "operational",
+      "section": "E5 Circular economy and resource use – Impacts on people and environment",
+      "page": 72,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: measure waste streams, prioritise prevention and reuse, segregate recyclable materials, and ensure compliant treatment and disposal.",
+      "source_quote": "Waste generated in our own operations has a negative impact on the environment."
+    },
+    {
+      "reasoning": "The report identifies actual health and safety incidents among Vestas’ own workforce and separately identifies injuries as a financial risk through delays, lost hours, and compensation costs. This is a health and safety risk because worker injury or illness may harm people and disrupt operations.",
+      "title": "Health and safety incidents involving own workforce",
+      "description": "Health and safety incidents negatively affect Vestas’ own workforce. Potential injuries may cause delays, lost work hours, and compensation costs, creating both human harm and financial consequences.",
+      "category": "health_safety",
+      "section": "S1 Own Workforce – Impacts and financial risks",
+      "page": 73,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: apply a robust occupational health and safety management system, hazard identification and controls, incident reporting and investigation, worker training, and corrective-action tracking.",
+      "source_quote": "Potential injuries leading to delays, lost work hours and compensation costs pose a financial risk."
+    },
+    {
+      "reasoning": "The report identifies actual negative health and safety impacts on upstream supply-chain workers. This is a supply-chain and health-and-safety risk because the disclosed harm concerns workers employed in the upstream supply chain.",
+      "title": "Health and safety incidents involving supply-chain workers",
+      "description": "Incidents involving workers in the upstream supply chain have a negative impact on those workers. The report scores related financial risks and opportunities as immaterial, but the disclosed human impact remains a risk requiring attention.",
+      "category": "health_safety",
+      "section": "S2 Workers in the value chain – Impacts on people and environment",
+      "page": 73,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: conduct supplier health-and-safety due diligence, set contractual requirements, assess high-risk sites, provide remediation support, and monitor corrective actions.",
+      "source_quote": "The negative impact related to health and safety incidents of workers in the upstream supply chain."
+    },
+    {
+      "reasoning": "The report identifies actual negative impacts from incidents involving contractors and sub-contractors working at Vestas sites and links potential injuries to operational delays and costs. This is a health and safety risk affecting workers at company operations.",
+      "title": "Health and safety incidents involving contractors",
+      "description": "Incidents involving contractors, sub-contractors, and temporary workers at Vestas manufacturing, construction, and service sites negatively affect workers. Injuries can also cause delays, lost work hours, and compensation costs.",
+      "category": "health_safety",
+      "section": "S2 Workers in the value chain – Impacts and financial risks",
+      "page": 73,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: apply consistent site safety requirements to contractors, verify competence and induction, coordinate work permits and hazard controls, and investigate incidents with corrective actions.",
+      "source_quote": "Potential injuries to value chain workers leading to delays, lost work hours and compensation costs pose a risk."
+    },
+    {
+      "reasoning": "The report identifies a potential risk of forced and child labour in Vestas’ supply chain and expressly notes potential fines related to these issues. This is a governance and compliance risk because it concerns severe labour-rights violations and associated penalties.",
+      "title": "Potential forced or child labour in the supply chain",
+      "description": "The report identifies a risk of forced and child labour in the supply chain and states that Vestas’ global supplier network creates potential exposure to related fines. The issue may also result in serious harm to workers and legal or reputational consequences.",
+      "category": "governance_compliance",
+      "section": "S2 Workers in the value chain – Impacts and financial risks",
+      "page": 73,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: conduct risk-based human-rights due diligence, supplier screening and audits, worker-accessible grievance mechanisms, remediation, and responsible disengagement where necessary.",
+      "source_quote": "Vestas’ global network of suppliers combined with the risk of fines related to child and forced labour constitute a potential risk."
+    },
+    {
+      "reasoning": "The report identifies potential negative economic and social effects on local communities from land-use restrictions and physical or economic displacement during wind farm construction. This is an operational and social risk arising from project land access and development.",
+      "title": "Community displacement and economic impacts from land use",
+      "description": "Land-use restrictions during wind farm construction may temporarily negatively affect communities and cause physical or economic displacement, including income losses. These impacts may harm local livelihoods and create project and stakeholder risks.",
+      "category": "operational",
+      "section": "S3 Affected communities – Impacts on people and environment",
+      "page": 74,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: assess social impacts before project development, consult affected communities, avoid or minimise displacement, and provide fair compensation and livelihood restoration where impacts cannot be avoided.",
+      "source_quote": "Land-use restrictions during wind farm construction leading to a temporary negative impact in the form of physical and economic displacement (e.g income losses) of local communities."
+    },
+    {
+      "reasoning": "The report identifies potential negative impacts where Indigenous Peoples’ rights to own, control, and use their lands are not respected during wind farm development, construction, or operation. This is a governance and compliance risk involving Indigenous rights and consent.",
+      "title": "Failure to respect Indigenous Peoples’ land rights and consent",
+      "description": "Failure to respect Indigenous Peoples’ rights to own, control, and use their lands may negatively affect them during wind farm development, construction, and operation. This may also expose projects to opposition, delay, dispute, and legal or reputational consequences.",
+      "category": "governance_compliance",
+      "section": "S3 Affected communities – Impacts on people and environment",
+      "page": 74,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: engage Indigenous Peoples early and continuously, respect applicable free, prior, and informed consent processes, assess land rights, and establish accessible grievance and remedy mechanisms.",
+      "source_quote": "Failure to respect indigenous peoples right to own, control and use their lands in development, construction and operation of wind farms is a negative impact."
+    },
+    {
+      "reasoning": "The report says inadequate grid expansion, ineffective auction design, and permit delays could raise costs, hinder investment, and reduce the viability of wind deployment. This is a regulatory and market risk because it arises from enabling market conditions and permitting frameworks.",
+      "title": "Insufficient market and grid conditions for wind deployment",
+      "description": "Inadequate grid expansion, ineffective auction design, and permitting delays may increase costs and hinder investment. These conditions could reduce the viability and pace of wind deployment, affecting market prospects for Vestas.",
+      "category": "market",
+      "section": "G1 Business Conduct – Financial risks or opportunities",
+      "page": 74,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: engage policymakers and grid operators, monitor permitting and auction pipelines, and align commercial commitments with realistic infrastructure and approval timelines.",
+      "source_quote": "Inadequate grid expansion, ineffective auction design and permit delays could increase costs, hinder investments, and reduce the viability of wind deployment."
+    },
+    {
+      "reasoning": "The report identifies a potential negative societal impact from cyber attacks on wind farm infrastructure and separately identifies financial and operational risks from cyber incidents. This is a cyber risk because attacks could disrupt power generation, expose intellectual property, and create legal liability.",
+      "title": "Cyber incidents affecting wind farms and Vestas operations",
+      "description": "Cyber attacks on wind farm infrastructure may cause power outages and increase electricity prices, negatively affecting society and people. For Vestas, attacks may disrupt business operations, expose intellectual property, or cause legal liability and financial loss.",
+      "category": "cyber",
+      "section": "G1 Business Conduct – Cyber security",
+      "page": 74,
+      "mitigation_action": "The report describes a cyber risk management strategy, investment in cyber security, security standards, security operations centres, and employee training on page 118. Continue threat monitoring, incident response, secure technology development, and coordination with customers and relevant authorities.",
+      "source_quote": "Cyber attacks might disrupt business operations, expose intellectual property, or cause legal liability."
+    },
+    {
+      "reasoning": "The report identifies Vestas’ global presence as increasing its exposure to corruption and bribery. This is a governance and compliance risk because such misconduct may lead to legal penalties, investigations, financial loss, and reputational damage.",
+      "title": "Corruption and bribery exposure",
+      "description": "Vestas’ global presence creates increased risk of exposure to corruption and bribery. Actual misconduct or inadequate controls could result in legal and regulatory consequences, financial costs, and loss of trust.",
+      "category": "governance_compliance",
+      "section": "G1 Business Conduct – Financial risks or opportunities",
+      "page": 74,
+      "mitigation_action": "Not stated in ingested scope. Standard practice: maintain a risk-based anti-bribery compliance programme, third-party due diligence, employee training, controls over gifts and payments, confidential reporting channels, and investigation and remediation procedures.",
+      "source_quote": "Vestas’ global presence presents an increased risk of exposure to corruption and bribery."
+    },
+    {
+      "reasoning": "The report describes potential cyber incidents as capable of disrupting Vestas’ ability to control power plants, with consequences for customers and society, and says geopolitical tensions amplify the threat. This is a cyber risk due to the possibility of outages and higher electricity prices caused by attacks on connected energy infrastructure.",
+      "title": "Cyber incidents disrupting power plants and electricity supply",
+      "description": "Politically or financially motivated threat actors may seek to trigger power outages by disrupting Vestas’ ability to control power plants. Disruption may affect customers’ power-supply obligations and lead indirectly to outages or higher electricity prices for consumers.",
+      "category": "cyber",
+      "section": "G1 – Entity-specific Cyber security: Impacts, risks, and opportunities",
+      "page": 118,
+      "mitigation_action": "The report describes an enterprise-wide Cyber Risk Management Strategy, customer cyber risk services, security operations centres, security standards, and employee training. Continue applying the strategy across customer, manufacturing, operational, and strategic domains and maintain rapid detection and response capabilities.",
+      "source_quote": "The impact is to be understood as the disruption of Vestas’ ability to control power plants, which directly impacts customers, and, ultimately, society."
+    }
+  ]
+}

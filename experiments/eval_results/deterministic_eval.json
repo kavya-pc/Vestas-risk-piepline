@@ -1,0 +1,167 @@
+{
+  "results": [
+    {
+      "name": "Image Extraction (Page 51)",
+      "file": "output_image_p51.json",
+      "schema_valid": true,
+      "schema_error": null,
+      "expected_count": 3,
+      "predicted_count": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "duplicate_matches": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "forbidden_hits": [],
+      "strict_category_acc": 1.0,
+      "acceptable_category_acc": 1.0,
+      "page_in_scope_acc": 1.0,
+      "avg_mitigation_keyword_recall": 1.0,
+      "quote_grounding_rate": 1.0,
+      "details": [
+        {
+          "pred_title": "Geopolitics and regulatory framework",
+          "matched_id": "RISK-01",
+          "match_score": 1.0,
+          "status": "TP",
+          "strict_category_ok": true,
+          "acceptable_category_ok": true,
+          "page": 51,
+          "page_in_scope_ok": true,
+          "mitigation_abstention_ok": null,
+          "mitigation_keyword_recall": 1.0,
+          "matched_keywords": [
+            "monitoring",
+            "regionalised manufacturing",
+            "advocacy",
+            "indexation",
+            "hedging"
+          ],
+          "expected_keywords": [
+            "monitoring",
+            "regionalised manufacturing",
+            "advocacy",
+            "indexation",
+            "hedging"
+          ],
+          "quote_grounded": true
+        },
+        {
+          "pred_title": "Project execution",
+          "matched_id": "RISK-02",
+          "match_score": 1.0,
+          "status": "TP",
+          "strict_category_ok": true,
+          "acceptable_category_ok": true,
+          "page": 51,
+          "page_in_scope_ok": true,
+          "mitigation_abstention_ok": null,
+          "mitigation_keyword_recall": 1.0,
+          "matched_keywords": [
+            "project governance",
+            "planning",
+            "commercial and delivery",
+            "scalable manufacturing",
+            "suppliers"
+          ],
+          "expected_keywords": [
+            "project governance",
+            "planning",
+            "commercial and delivery",
+            "scalable manufacturing",
+            "suppliers"
+          ],
+          "quote_grounded": true
+        },
+        {
+          "pred_title": "Cyber attacks",
+          "matched_id": "RISK-03",
+          "match_score": 1.0,
+          "status": "TP",
+          "strict_category_ok": true,
+          "acceptable_category_ok": true,
+          "page": 51,
+          "page_in_scope_ok": true,
+          "mitigation_abstention_ok": null,
+          "mitigation_keyword_recall": 1.0,
+          "matched_keywords": [
+            "cyber risks",
+            "cyber security services",
+            "standards"
+          ],
+          "expected_keywords": [
+            "cyber risks",
+            "cyber security services",
+            "standards"
+          ],
+          "quote_grounded": true
+        }
+      ]
+    },
+    {
+      "name": "Text Extraction (Page 118)",
+      "file": "output_text_p118.json",
+      "schema_valid": true,
+      "schema_error": null,
+      "expected_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "duplicate_matches": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "forbidden_hits": [],
+      "strict_category_acc": 1.0,
+      "acceptable_category_acc": 1.0,
+      "page_in_scope_acc": 1.0,
+      "avg_mitigation_keyword_recall": 0.8,
+      "quote_grounding_rate": 1.0,
+      "details": [
+        {
+          "pred_title": "Cyber security risks (entity-specific)",
+          "matched_id": "RISK-09",
+          "match_score": 1.0,
+          "status": "TP",
+          "strict_category_ok": true,
+          "acceptable_category_ok": true,
+          "page": 118,
+          "page_in_scope_ok": true,
+          "mitigation_abstention_ok": null,
+          "mitigation_keyword_recall": 0.8,
+          "matched_keywords": [
+            "ISA/IEC 62443",
+            "Security Operations Centre",
+            "Cyber Academy",
+            "Cyber Risk Management Strategy"
+          ],
+          "expected_keywords": [
+            "CISO",
+            "ISA/IEC 62443",
+            "Security Operations Centre",
+            "Cyber Academy",
+            "Cyber Risk Management Strategy"
+          ],
+          "quote_grounded": true
+        }
+      ]
+    },
+    {
+      "name": "Dummy Zero-Risk Test",
+      "file": "output_dummy_no_risk.json",
+      "schema_valid": true,
+      "schema_error": null,
+      "expected_count": 0,
+      "predicted_count": 0,
+      "zero_risk_pass": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "forbidden_hits": [],
+      "details": []
+    }
+  ]
+}

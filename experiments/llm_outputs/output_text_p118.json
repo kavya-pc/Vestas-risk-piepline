@@ -1,0 +1,29 @@
+{
+  "company": "Vestas",
+  "sector": "Not stated in ingested scope",
+  "report_year": 2025,
+  "pipeline_version": "Not stated in ingested scope",
+  "model_name": "gpt-6-luna",
+  "extracted_at": "2026-12-13",
+  "telemetry": {
+    "text_pages": [
+      118
+    ],
+    "prompt_tokens": 2518,
+    "completion_tokens": 522,
+    "elapsed_seconds": 4.93,
+    "estimated_cost_usd": 0.000513
+  },
+  "risks": [
+    {
+      "reasoning": "The report explicitly labels this as a risk and states that a successful cyber-attack could cause significant financial losses; it is therefore a disclosed financial and cyber risk, not an opportunity. The risk and its management actions appear on page 118.",
+      "title": "Cyber security risks (entity-specific)",
+      "description": "Cyber-attacks targeting Vestas’ digitally connected and geographically dispersed wind turbines could disrupt energy production and cause outages. A successful attack could interrupt Vestas’ operations, erode partner trust, and result in significant financial losses.",
+      "category": "cyber",
+      "section": "G1 – Entity-specific Cyber security — SBM-3 Impacts, risks, and opportunities",
+      "page": 118,
+      "mitigation_action": "Vestas applies an enterprise-wide Cyber Risk Management Strategy to identify, assess, communicate, and mitigate cyber risks, and has increased investment in cyber security across R&D, service, and digital infrastructure. Actions also include contributing to open-source initiatives that standardise cyber risk quantification; using built-in security standards aligned with the ISA/IEC 62443 Series; operating internal and customer-focused Security Operations Centres; and providing employee training through the Cyber Academy.",
+      "source_quote": "For Vestas, a successful cyber-attack could interrupt operations, erode partner trust, and cause significant financial losses."
+    }
+  ]
+}

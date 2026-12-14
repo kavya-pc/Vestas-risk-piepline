@@ -1,0 +1,165 @@
+Work with suppliers to reduce 
+supply chain Scope 3 emissions 
+from raw materials, component 
+manufacturing, and global transport
+We are committed to decarbonising our supply chain, which 
+accounts for more than 98 percent of our carbon footprint. 
+Since 2020, we have worked to reduce emissions with our 
+strategic suppliers. Today, we collaborate with strategic sup-
+pliers of steel, iron, blades, and transport, as these areas  
+account for a large share of Vestas’ Scope 3 emissions.
+To reduce Scope 3 emissions, we prioritise gathering sustain-
+ability data from suppliers, focusing on high-emitting sources 
+like steel and blade production. This provides the basis for evi-
+dence-based target setting with suppliers and supports our 
+overall Scope 3 reduction target. We are committed to conti- 
+nuous improvement and driving the development of  
+supplier-specific sustainability data.
+Commercialise low-emission steel 
+Decarbonising steel production is crucial to meet our reduc-
+tion targets. Furthermore, upcoming carbon taxes and tariffs 
+will increase costs for imported conventional steel and thus  
+increase the need for emissions-reduced steel.
+In 2023, Vestas partnered with ArcelorMittal to manufacture 
+low-emission steel by melting scrap steel in an electric arc  
+furnace powered entirely by wind energy, reducing GHG emis-
+sions by up to 66 percent compared to the conventional steel 
+making route1.
+In 2025, Vestas received orders for more than 22,000 tonnes 
+of low-emission steel on the projects Nordlicht phase 1 and 2 
+and Clashindarroch. This amount of low-emission steel avoids 
+approximately 37 kt CO2e compared with conventional steel. 
+Although low-emission steel is currently included in only a 
+small share of our constructed projects, we are working closely 
+with partners across our value chain to increase its adoption.
+Achieved and expected GHG 
+­emission reductions
+Our combined Scope 1 and (market-based) Scope 2 GHG 
+emissions have increased by 9 percent from our 2022 base-
+line. For Scope 3, we have achieved a 10 percent decrease in 
+emissions intensity (kg CO2e / MWh) since our 2022 baseline. 
+The emission reduction expected by 2030, compared to our 
+2022 baseline, is a 50 percent reduction for Scope 1 and 2, 
+and a 45 percent reduction in intensity for Scope 3. We intend 
+to complete our actions by 2030, which is the target year of 
+our near-term GHG reduction targets.
+Operating expenses (OPEX) and 
+capital expenditures (CAPEX) 
+related to emission reduction  
+actions
+Our ability to implement GHG reduction actions depends on 
+the allocation of resources. In 2025, we allocated EUR 0.3m  
+in CAPEX (2024: EUR 0.5m) and EUR 32.4m in OPEX (2024: 
+EUR 23.2m) to support the implementation of the actions.  
+In 2026, we expect to allocate EUR 1.2m in CAPEX and EUR 
+32.2m in OPEX to support implementation of the transition 
+plan. The type of financial resources allocated to achieve our 
+actions are primarily employee costs, leasing costs of vehicles 
+and capital expenditure related to software and property, 
+plant, and equipment. 
+The operating expenditure related to emission reduction ac-
+tions is included in notes 1.4 and 1.5 in the financial state-
+ments, while the capital expenditure is included in notes 3.1 
+and 3.2. Our OPEX and CAPEX related to the reduction of our 
+GHG emissions are aligned in accordance with the Commission 
+Delegated Regulation (EU) 2026/73. For more information on 
+reporting on the key performance indicators in relation to the 
+EU Taxonomy, see pages 129-132. 
+MDR-T, E1-4 
+Metrics and targets
+Targets related to climate change 
+mitigation
+We have set targets to mitigate our environmental impact in 
+line with our commitment to manage our impact on climate 
+change. The targets make up the first pillar in our sustainabil-
+ity strategy, which was developed by Group Sustainability in 
+collaboration with experts across the organisation, reviewed 
+by the Sustainability Committee at the time, and approved by 
+the Executive Management and Board of Directors.  
+1    According to the Environmental Product Declaration from 
+ArcelorMittal Europe.
+Through climate targets, we aim to meet the objectives of our 
+SQHE Policy and HSE Framework (see page 80 for information 
+about our policies).
+Approach to target setting and 
+reviews
+Our GHG emission reduction targets were originally validated 
+by the Science Based Targets Initiative (SBTi) in 2020. In line 
+with the SBTi five-year review cycle, in 2025, we reviewed our 
+targets and submitted revised targets to SBTi for validation.
+In updating the targets, we have followed SBTi’s latest  
+standards for ambition level to ensure the targets are based 
+on conclusive scientific evidence and consistent with our GHG 
+inventory boundaries. We followed SBTi’s methodology and 
+the Greenhouse Gas Protocol when defining the targets,  
+including adhering to SBTi’s cross-sector absolute reduction 
+requirement for Scope 1 and 2, to reduce emissions at a mini-
+mum of 4.2 percent annually, regardless of business growth; 
+this ensures the target is aligned with the emission reductions 
+needed to adhere to the Paris Agreement 1.5°C scenario. 
+There have been significant changes to our baseline, the 
+Scope 3 metrics, and target calculation methodology during 
+2025, which are described in the “Basis for Preparation” on 
+page 82 and under “Progress on Scope 1, 2, and 3 GHG emis-
+sions” on page 88. The performance on our original baseline 
+and targets is described on page 89. 
+We evaluate our performance on our Scope 1 and 2 target 
+quarterly through reviews by members of Executive Manage-
+ment, the Audit Committee, and the Board of Directors.  
+Progress is communicated externally in our interim reports 
+and internally in quarterly performance reviews and townhall 
+meetings. We evaluate our performance on the Scope 3 target 
+annually. 
+The metric used is tonnes of CO2e for the combined Scope 1 
+and 2 absolute target, and kilogrammes of CO2e/MWh for the 
+Scope 3 intensity target. The performance on these metrics  
+is also broken down by segment and region to understand 
+trends and set specific CO2e reduction action plans. We ensure 
+that our baseline value is representative by reviewing that the 
+scope of activities remains the same year-on-year. 
+Where activities have changed, the baseline has been adjusted 
+so the scope is consistent from baseline year to target report-
+ing years. By doing so, we consider external factors and their 
+influence on our baseline. As described in section E1-3,  
+we have implemented a series of actions to reduce our GHG 
+emissions across Scope 1, 2, and 3.
+Target for Scope 1 and 2 GHG 
+emissions 
+Our Scope 1 and 2 decarbonisation lever is aligned with our 
+target boundary, which covers 100 percent of our Scope 1  
+and 2 emissions across all geographies in our own operations.  
+To reach our 2030 target, we need to reduce our Scope 1 and 
+marketbased Scope 2 emissions by 50 percent from a 2022 
+baseline. 
+We have set an absolute, combined Scope 1 and 2 target, 
+meaning that we measure progress on the total combined 
+Scope 1 and market-based Scope 2 emissions. The share of 
+emission reductions needed from Scope 1 and 2 respectively 
+to reach the target is not set, though we expect the remaining 
+emission reductions will come primarily from Scope 1 (approx-
+imately 50 percent). When validating our targets, SBTi con-
+firmed that our Scope 1 and 2 combined target is in line with 
+limiting global warming to 1.5°C above pre-industrial tempe- 
+rature levels.
+E1-4 
+GHG emission reduction targets
+2022 baseline
+2030 mid-term target
+Number
+Percent
+Number
+Scope 1 + market-based Scope 2 (tonnes CO2e)
+100,000
+50
+50,000
+Scope 3 emissions intensity (kg CO2e / MWh generated) 
+7.09
+45
+3.9
+87
+Vestas Annual Report 2025
+Sustainability statement
+Financial statements
+Auditor and management statements
+Our business
+E1 Climate change

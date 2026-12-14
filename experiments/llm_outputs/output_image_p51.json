@@ -1,0 +1,48 @@
+{
+  "company": "Vestas Wind Systems A/S",
+  "sector": "Wind energy",
+  "report_year": 2025,
+  "pipeline_version": "1.0",
+  "model_name": "gpt-6-luna",
+  "extracted_at": "2026-12-13",
+  "telemetry": {
+    "test_page": 51,
+    "dpi": 150,
+    "prompt_tokens": 3466,
+    "completion_tokens": 883,
+    "elapsed_seconds": 6.64,
+    "estimated_cost_usd": 0.000788
+  },
+  "risks": [
+    {
+      "reasoning": "The report explicitly identifies geopolitical and regulatory developments as a main risk and describes their potential to disrupt markets, supply chains, and competitiveness. The category is regulatory because the risk includes changing regulatory frameworks, trade restrictions, tariffs, and sanctions.",
+      "title": "Geopolitics and regulatory framework",
+      "description": "Geopolitical tensions and regulatory shifts create uncertainty across global markets and can disrupt supply chains and delay shipments. Tariffs and trade barriers may increase costs, reduce market volumes, and weaken Vestas’ cost efficiency and competitiveness.",
+      "category": "regulatory",
+      "section": "Main risks",
+      "page": 51,
+      "mitigation_action": "We manage geopolitical risks by continuously monitoring global developments and implementing appropriate mitigations. By maintaining a global and regionalised manufacturing footprint, Vestas can effectively respond to geopolitical shifts and regulatory changes. Proactive advocacy ensures alignment and compliance with evolving policies and the regulatory climate. Additionally, we exercise commercial discipline and utilise indexation and financial hedging strategies to minimise exposure.",
+      "source_quote": "Geopolitical tensions and regulatory shifts create uncertainty across global markets, which can disrupt and delay supply chains, and increase costs through tariffs and trade barriers."
+    },
+    {
+      "reasoning": "Project execution is listed as a main risk, with disclosed consequences including delivery delays, cost overruns, margin erosion, and weakened competitiveness. The category is operational because the risk concerns project delivery, production capacity, quality control, logistics, and coordination.",
+      "title": "Project execution",
+      "description": "Execution challenges can delay delivery and increase costs, especially as offshore projects grow in scale and complexity. Quality issues, cost overruns, and margin erosion can undermine Vestas’ ability to secure new business, reduce investor confidence, and weaken long-term competitiveness.",
+      "category": "operational",
+      "section": "Main risks",
+      "page": 51,
+      "mitigation_action": "We mitigate execution risks through project governance, enhanced planning functions, and continuous alignment between commercial and delivery teams. We invest in scalable manufacturing capacity and maintain close coordination with suppliers to secure timely component availability.",
+      "source_quote": "Challenges in project execution can lead to delays in delivery, cost overruns, and margin erosion, particularly as offshore projects grow in scale and complexity."
+    },
+    {
+      "reasoning": "Cyber attacks are explicitly presented as a main risk, and the report describes potential disruption to customers’ operations, electricity outages, economic loss, and reputational damage. The category is cyber because the disclosed threat involves attacks on Vestas’ digital assets, energy solutions, and infrastructure.",
+      "title": "Cyber attacks",
+      "description": "Cyber attacks could disrupt energy production and customers’ operations, potentially causing electricity outages and physical damage to assets. A successful attack on Vestas’ energy solutions or infrastructure could also lead to significant economic loss and reputational damage.",
+      "category": "cyber",
+      "section": "Main risks",
+      "page": 51,
+      "mitigation_action": "We are developing cyber security services aimed at helping our customers navigate cyber risks effectively, fulfil industry requirements and standards, and uphold their responsibilities.",
+      "source_quote": "A successful cyber attack on Vestas’ energy solutions and our infrastructures might result in significant economic loss and reputational damage."
+    }
+  ]
+}

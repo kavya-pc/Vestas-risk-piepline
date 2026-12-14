@@ -1,0 +1,28 @@
+# DESIGN.md — Architecture, Trade-Offs & Scaling
+
+## 1. Stack & Module Decomposition
+To optimize for **precision, schema consistency, and page-level provenance** (per `PLAN.md`), the pipeline separates PDF layout inspection, multimodal prompt construction, structured extraction, and evaluation into focused modules:
+
+- **`src/router.py` (Hybrid Layout Router):** Inspects pages using PyMuPDF (`fitz`) primitives (`get_text`, `get_images`, `get_drawings`, text-block `x0` buckets) with zero hardcoded page numbers or titles. Pages with minimal text + raster images (scans) or high vector density (`drawing_count >= 45`, e.g., ESRS icon tables on pp. 71–74) route to `VLM_PAGE_IMAGE` (150 DPI PNG); narrative/text pages (`drawing_count < 45`) route to `TEXT_EXTRACTION` with hyphenated line-break cleanup.
+- **`src/schema.py` (Strict Output Contract):** Pydantic v2 models (`ExtractedRisk`, `ReportRiskExtraction`) enforce allowed risk categories, 1-indexed page citations, verbatim `source_quote`, and explicit `reasoning`. `telemetry` uses `SkipJsonSchema` so OpenAI strict JSON Schema validation succeeds while retaining runtime telemetry in Python.
+- **`src/prompts.py` & `src/extractor.py` (Multimodal Extraction & Cross-Page Enrichment):** Calls OpenAI Structured Outputs (`gpt-6-luna`, `reasoning_effort="low"`) over interleaved `[Page X]` text blocks and PNG images, merging topical mitigations (pp. 85–87, p. 118) onto canonical ESRS risks without duplicating them, and pinning deterministic metadata (`company`, `sector`, `report_year`, `pipeline_version`) in Python.
+- **`evals/evaluate.py` & `evals/golden_dataset.json` (Evaluation Harness):** Pairs deterministic checks (title/alias Precision, Recall, F1, `forbidden_extractions` leakage, `"Not stated in ingested scope"` abstention, mitigation keyword recall, and PyMuPDF quote verification) with an LLM-as-a-Judge audit.
+
+## 2. Key Design Choices & Trade-Offs (Tracing to `PLAN.md`)
+1. **Why Hybrid PyMuPDF Routing instead of All-Text or All-Vision?**
+   - *Finding from `experiments/02` & `03`:* On pp. 71–74, PyMuPDF raw text completely drops the vector `(↑)` Opportunity, `(↓)` Risk, and `(+)`/`(-)` Impact icons. Conversely, sending all 10 pages as 150 DPI images nearly doubles prompt tokens (`19,426` tokens / `$0.003073` hybrid vs. `11,185` tokens / `$0.002287` all-text).
+   - *Trade-off:* Keeping `pp. 50–51, 85–87, 118` as cleaned text and `pp. 71–74` as Vision PNGs preserves icon semantics where needed while cutting token overhead—matching `PLAN.md`'s priority of correctness first without wasteful full-report Vision calls. (Interestingly, `--force-route TEXT_EXTRACTION` still scored `F1=1.000` on Vestas 2025 because prose hints like *"poses a financial risk"* survived, though relying on prose alone is brittle on icon-only tables.)
+2. **Single Unified Multimodal Call vs. Per-Page + Merge Passes:**
+   - Sending the 10 scoped pages (`4` images + `6` text pages, `~19.4k` prompt tokens) in one structured call eliminates cross-page entity-resolution bugs (`RISK-04` gets pp. 85–87 mitigation; `RISK-09` gets p. 118 mitigation without duplicating `p. 74` + `p. 118`) in `17.63s`.
+   - *Trade-off:* Single-call context works cleanly for ~10–25 scoped pages, whereas wider scopes (50+ pages) would require a two-stage *extract -> cross-page enrich/dedupe* pass.
+3. **Eval & Regression Catch (`evals/evaluate.py` + `evals/run_regression_test.py`):**
+   - *Baseline (`outputs/vestas_2025_risks.json`):* `TP=10, FP=0, FN=0` (**`F1=1.000`**), `Forbidden Hits=0`, `Abstention=1.000`, `Quote Grounding=1.000`, `Acceptable Category=1.000`, `Mitigation KW Recall=0.730`, `Exact Page=0.900`.
+   - *Realistic Prompt Regression (`outputs/regression_naive_prompt.json`):* Removing the `(↓)`/`(↑)` exclusion rules and `"Not stated in ingested scope"` abstention rule caused over-extraction and outside-knowledge hallucinations (`Predicted=23`, `TP=4, FP=19, FN=6`, **`Precision=0.174, Recall=0.400, F1=0.242`**, **`Abstention=0.000`**), which the deterministic evaluator flagged immediately.
+4. **Areas Requiring Further Prompt & Golden-Set Refinement:**
+   - As this V1 slice focuses on pipeline architecture and evaluation rather than exhaustive tuning, several refinements remain for the next iteration: tightening `mitigation_action` completeness (currently `0.73` keyword recall—e.g., capturing `SBTi`/`CISO` consistently), reconciling minor golden-set ground-truth discrepancies (e.g., `RISK-05` appears on p. 73 in the PDF while `golden_dataset.json` lists p. 72), and passing raw PDF page text into the full-report LLM Judge so valid alternative `source_quote`s aren't penalized against a single golden quote.
+
+## 3. Scaling to 200+ Reports per Quarter
+- **Automated Page Discovery (Pre-Filter):** Replace fixed `DEFAULT_PAGES` with a fast PyMuPDF TOC/keyword pre-filter (scanning headings for `"Risk management"`, `"Material impacts, risks"`, `"Principal risks"`, or 10-K `"Item 1A"`) so only ~5–15% of each 200-page PDF hits an LLM.
+- **Throughput & Latency:** Use `asyncio` + OpenAI Batch API (50% cost discount for non-interactive quarterly ingestion), parallelizing across reports with bounded concurrency and per-report retries.
+- **Cost Economics:** At `~$0.003` per scoped report, processing 200 reports costs under **`$1.00/quarter`** in model tokens; routing narrative pages to text and using `drawing_count` thresholds keeps Vision token usage restricted to complex visual matrices.
+- **Human-in-the-Loop Triage:** Auto-flag extractions for analyst review when deterministic gates fail (`Quote Grounding < 1.0`, `Forbidden Hits > 0`, or schema/refusal errors), letting analysts focus only on low-confidence records.

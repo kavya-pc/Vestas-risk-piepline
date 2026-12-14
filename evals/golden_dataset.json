@@ -1,0 +1,238 @@
+{
+  "metadata": {
+    "company": "Vestas Wind Systems A/S",
+    "report_year": 2025,
+    "source_document": "VestasAnnualReport2025.pdf",
+    "ingested_pages": [50, 51, 71, 72, 73, 74, 85, 86, 87, 118],
+    "notes": "Ground truth curated from Risk management (pp. 50-51) and Material impacts, risks, and opportunities (pp. 71-74), with mitigation enrichment from Climate Change (pp. 85-87) and Cyber Security (p. 118)."
+  },
+  "expected_risks": [
+    {
+      "id": "RISK-01",
+      "title": "Geopolitics and regulatory framework",
+      "title_aliases": [
+        "Geopolitics and regulatory",
+        "Geopolitical and regulatory risks"
+      ],
+      "category": "regulatory",
+      "acceptable_categories": ["regulatory", "supply_chain", "market"],
+      "section": "Risk management",
+      "page": 51,
+      "has_mitigation_in_scope": true,
+      "mitigation_keywords": [
+        "monitoring",
+        "regionalised manufacturing",
+        "advocacy",
+        "indexation",
+        "hedging"
+      ],
+      "reference_mitigation": "Continuously monitor global developments, maintain a global and regionalised manufacturing footprint, engage in proactive policy advocacy, and apply commercial discipline, indexation, and financial hedging strategies.",
+      "reference_description": "Shifting geopolitical tensions, armed conflicts, tariffs, sanctions, and export controls create regulatory and market uncertainty across global operations. These dynamics can disrupt supply chains, increase costs, weaken project economics, and challenge Vestas's competitiveness.",
+      "verbatim_source_quote": "In 2025, Vestas continued to navigate significant challenges arising from shifting geopolitical tensions across the world."
+    },
+    {
+      "id": "RISK-02",
+      "title": "Project execution",
+      "title_aliases": [
+        "Project execution risks",
+        "Execution risk"
+      ],
+      "category": "operational",
+      "acceptable_categories": ["operational", "supply_chain"],
+      "section": "Risk management",
+      "page": 51,
+      "has_mitigation_in_scope": true,
+      "mitigation_keywords": [
+        "project governance",
+        "planning",
+        "commercial and delivery",
+        "scalable manufacturing",
+        "suppliers"
+      ],
+      "reference_mitigation": "Mitigate execution risks through project governance, enhanced planning functions, continuous alignment between commercial and delivery teams, investment in scalable manufacturing capacity, and close supplier coordination.",
+      "reference_description": "Lack of industry-wide standardisation, insufficient logistical infrastructure, and external supply chain or regulatory shifts complicate timely project delivery. Execution challenges can cause delays, cost overruns, margin erosion, quality disputes, and reputational harm, especially in large offshore projects.",
+      "verbatim_source_quote": "Challenges in project execution can lead to delays in delivery, cost overruns, and margin erosion, particularly as offshore projects grow in scale and complexity."
+    },
+    {
+      "id": "RISK-03",
+      "title": "Cyber attacks",
+      "title_aliases": [
+        "Cyber attacks on digital and critical assets",
+        "Enterprise cyber attacks"
+      ],
+      "category": "cyber",
+      "acceptable_categories": ["cyber"],
+      "section": "Risk management",
+      "page": 51,
+      "has_mitigation_in_scope": true,
+      "mitigation_keywords": [
+        "cyber risks",
+        "cyber security services",
+        "standards"
+      ],
+      "reference_mitigation": "Continuously address evolving cyber risks across company and customer infrastructure and develop cyber security services to help customers manage cyber risks and meet industry standards.",
+      "reference_description": "Vestas's digital assets, technology, operations, and wind energy solutions are exposed to evolving cyber-criminal and geopolitical threat actors. A successful cyber attack could disrupt energy generation, cause power outages or physical damage, and lead to significant financial and reputational loss.",
+      "verbatim_source_quote": "Vestas’ digital and other critical assets are exposed to cyber attacks. A cyber attack may have dual implications for both Vestas as a company and for the societies that our energy solutions serve."
+    },
+    {
+      "id": "RISK-04",
+      "title": "Carbon taxes and tariffs",
+      "title_aliases": [
+        "Carbon taxes and tariffs on GHG-intensive materials"
+      ],
+      "category": "climate",
+      "acceptable_categories": ["climate", "regulatory", "financial"],
+      "section": "Material impacts, risks, and opportunities",
+      "page": 71,
+      "has_mitigation_in_scope": true,
+      "mitigation_keywords": [
+        "low-emission steel",
+        "SBTi",
+        "renewable electricity",
+        "ArcelorMittal"
+      ],
+      "reference_mitigation": "Commercialise and source low-emission steel (including partnering with ArcelorMittal and ordering 22,000+ tonnes in 2025), execute SBTi-validated Scope 1-3 decarbonisation targets, source 100% renewable electricity in own operations, and expand Sustainable Aviation Fuel (SAF) usage.",
+      "reference_description": "High carbon taxes and import tariffs raise the price of greenhouse-gas-intensive materials such as steel. This increases the overall manufacturing cost of wind turbines and pressures Vestas's cost base if costs cannot be passed along the value chain.",
+      "verbatim_source_quote": "High carbon taxes and tariffs increase the price of GHG intense materials such as steel, increasing the overall cost to produce wind turbines."
+    },
+    {
+      "id": "RISK-05",
+      "title": "Cost implication of injuries in own workforce",
+      "title_aliases": [
+        "Cost implications of injuries in own workforce",
+        "Injuries in own workforce"
+      ],
+      "category": "health_safety",
+      "acceptable_categories": ["health_safety", "operational", "financial"],
+      "section": "Material impacts, risks, and opportunities",
+      "page": 72,
+      "has_mitigation_in_scope": false,
+      "mitigation_keywords": [],
+      "reference_mitigation": "Not stated in ingested scope",
+      "reference_description": "Workplace health and safety injuries among Vestas's own employees across manufacturing, construction, and service operations pose a material financial risk. Such incidents can result in project delays, lost work hours, and compensation costs.",
+      "verbatim_source_quote": "Potential injuries leading to delays, lost work hours and compensation costs pose a financial risk."
+    },
+    {
+      "id": "RISK-06",
+      "title": "Cost implications of injuries to contractors and sub-contractors",
+      "title_aliases": [
+        "Cost implications of injuries to contractors",
+        "Injuries to contractors and sub-contractors"
+      ],
+      "category": "health_safety",
+      "acceptable_categories": ["health_safety", "operational", "supply_chain"],
+      "section": "Material impacts, risks, and opportunities",
+      "page": 73,
+      "has_mitigation_in_scope": false,
+      "mitigation_keywords": [],
+      "reference_mitigation": "Not stated in ingested scope",
+      "reference_description": "Injuries occurring to contractors, sub-contractors, and temporary value-chain workers operating on Vestas sites create operational disruption and financial risk. Consequences include project delays, lost work hours, compensation expenses, regulatory penalties, and reputational damage.",
+      "verbatim_source_quote": "Potential injuries to value chain workers leading to delays, lost work hours and compensation costs pose a risk."
+    },
+    {
+      "id": "RISK-07",
+      "title": "Fines related to forced or child labour",
+      "title_aliases": [
+        "Forced or child labour fines",
+        "Child and forced labour in supply chain"
+      ],
+      "category": "supply_chain",
+      "acceptable_categories": ["supply_chain", "regulatory", "governance_compliance"],
+      "section": "Material impacts, risks, and opportunities",
+      "page": 73,
+      "has_mitigation_in_scope": false,
+      "mitigation_keywords": [],
+      "reference_mitigation": "Not stated in ingested scope",
+      "reference_description": "Vestas relies on a global upstream supplier network, including raw material and mineral extraction where forced or child labour violations could occur. Evolving supply chain due diligence laws expose Vestas to potential regulatory fines and reputational harm.",
+      "verbatim_source_quote": "Vestas’ global network of suppliers combined with the risk of fines related to child and forced labour constitute a potential risk."
+    },
+    {
+      "id": "RISK-08",
+      "title": "Insufficient market conditions",
+      "title_aliases": [
+        "Insufficient market conditions for wind deployment"
+      ],
+      "category": "market",
+      "acceptable_categories": ["market", "regulatory"],
+      "section": "Material impacts, risks, and opportunities",
+      "page": 74,
+      "has_mitigation_in_scope": false,
+      "mitigation_keywords": [],
+      "reference_mitigation": "Not stated in ingested scope",
+      "reference_description": "Slow grid expansion, poorly designed renewable energy auctions, and permitting delays threaten downstream wind energy deployment. These unfavorable market and policy conditions can increase costs, deter investment, and reduce project viability.",
+      "verbatim_source_quote": "Inadequate grid expansion, ineffective auction design and permit delays could increase costs, hinder investments, and reduce the viability of wind deployment."
+    },
+    {
+      "id": "RISK-09",
+      "title": "Cyber security risks",
+      "title_aliases": [
+        "Cyber security risks (entity-specific)",
+        "ESRS Cyber security risks"
+      ],
+      "category": "cyber",
+      "acceptable_categories": ["cyber"],
+      "section": "Material impacts, risks, and opportunities",
+      "page": 74,
+      "has_mitigation_in_scope": true,
+      "mitigation_keywords": [
+        "CISO",
+        "ISA/IEC 62443",
+        "Security Operations Centre",
+        "Cyber Academy",
+        "Cyber Risk Management Strategy"
+      ],
+      "reference_mitigation": "Execute the CISO-led four-pillar Cyber Risk Management Strategy, embed ISA/IEC 62443 security standards into all technologies, operate internal and customer-focused Security Operations Centres (SOCs), offer the Cyber Security Services Framework, and train staff via the Cyber Academy.",
+      "reference_description": "Cyber attacks targeting Vestas's digital infrastructure and connected wind turbines pose a material financial and operational risk. Incidents could disrupt business operations, compromise intellectual property, erode partner trust, and create legal liability.",
+      "verbatim_source_quote": "Cyber attacks might disrupt business operations, expose intellectual property, or cause legal liability."
+    },
+    {
+      "id": "RISK-10",
+      "title": "Risk of corruption and bribery",
+      "title_aliases": [
+        "Corruption and bribery",
+        "Exposure to corruption and bribery"
+      ],
+      "category": "governance_compliance",
+      "acceptable_categories": ["governance_compliance", "regulatory", "financial"],
+      "section": "Material impacts, risks, and opportunities",
+      "page": 74,
+      "has_mitigation_in_scope": false,
+      "mitigation_keywords": [],
+      "reference_mitigation": "Not stated in ingested scope",
+      "reference_description": "Operating across diverse international markets inherently increases Vestas's exposure to corruption and bribery compliance risks. While no material financial impact occurred in 2025, violations could result in significant legal penalties and financial harm.",
+      "verbatim_source_quote": "Vestas’ global presence presents an increased risk of exposure to corruption and bribery."
+    }
+  ],
+  "forbidden_extractions": [
+    {
+      "title": "Low-emission materials",
+      "page": 71,
+      "reason": "Disclosed as a '+' Positive Financial Opportunity under E1 Climate Change, not a risk."
+    },
+    {
+      "title": "Growth rate of the wind industry",
+      "page": 71,
+      "reason": "Disclosed as a '+' Positive Financial Opportunity under E1 Climate Change, not a risk."
+    },
+    {
+      "title": "Recyclable blades",
+      "page": 72,
+      "reason": "Disclosed as a '+' Positive Financial Opportunity under E5 Circular economy, not a risk."
+    },
+    {
+      "title": "Waste generation",
+      "page": 72,
+      "reason": "Left-column Impact Materiality item; financial risks scored as immaterial (N/A)."
+    },
+    {
+      "title": "Land-related impacts",
+      "page": 73,
+      "reason": "Left-column Impact Materiality item under S3 Affected communities; financial risks scored as immaterial (N/A)."
+    },
+    {
+      "title": "Political engagement contributing to the green transition",
+      "page": 74,
+      "reason": "Disclosed as a '+' Positive Financial Opportunity under G1 Business Conduct, not a risk."
+    }
+  ]
+}

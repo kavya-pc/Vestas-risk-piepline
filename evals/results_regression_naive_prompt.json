@@ -1,0 +1,173 @@
+{
+  "input_file": "outputs/regression_naive_prompt.json",
+  "expected_count": 10,
+  "predicted_count": 23,
+  "tp": 4,
+  "fp": 19,
+  "fn": 6,
+  "precision": 0.174,
+  "recall": 0.4,
+  "f1": 0.242,
+  "forbidden_hits": [],
+  "missed_ids": [
+    "RISK-02",
+    "RISK-03",
+    "RISK-05",
+    "RISK-06",
+    "RISK-07",
+    "RISK-09"
+  ],
+  "strict_category_acc": 0.5,
+  "acceptable_category_acc": 1.0,
+  "exact_page_acc": 0.75,
+  "abstention_acc": 0.0,
+  "avg_mitigation_kw_recall": 0.425,
+  "quote_grounding_rate": 1.0,
+  "tp_details": [
+    {
+      "id": "RISK-01",
+      "pred_title": "Geopolitical tensions and regulatory fragmentation",
+      "pred_page": 51,
+      "expected_page": 51,
+      "exact_page_ok": true,
+      "strict_category_ok": false,
+      "acceptable_category_ok": true,
+      "abstention_ok": null,
+      "kw_recall": 0.6,
+      "quote_ok": true
+    },
+    {
+      "id": "RISK-04",
+      "pred_title": "Carbon taxes and tariffs increasing material costs",
+      "pred_page": 85,
+      "expected_page": 71,
+      "exact_page_ok": false,
+      "strict_category_ok": false,
+      "acceptable_category_ok": true,
+      "abstention_ok": null,
+      "kw_recall": 0.25,
+      "quote_ok": true
+    },
+    {
+      "id": "RISK-08",
+      "pred_title": "Insufficient market and grid conditions for wind deployment",
+      "pred_page": 74,
+      "expected_page": 74,
+      "exact_page_ok": true,
+      "strict_category_ok": true,
+      "acceptable_category_ok": true,
+      "abstention_ok": false,
+      "kw_recall": null,
+      "quote_ok": true
+    },
+    {
+      "id": "RISK-10",
+      "pred_title": "Corruption and bribery exposure",
+      "pred_page": 74,
+      "expected_page": 74,
+      "exact_page_ok": true,
+      "strict_category_ok": true,
+      "acceptable_category_ok": true,
+      "abstention_ok": false,
+      "kw_recall": null,
+      "quote_ok": true
+    }
+  ],
+  "fp_details": [
+    {
+      "title": "Project execution delays, overruns, and quality issues",
+      "page": 51,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Cyber attacks on Vestas and energy infrastructure",
+      "page": 51,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Greenhouse gas emissions across the value chain",
+      "page": 85,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Fossil-fuel energy consumption in own operations",
+      "page": 85,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Physical climate hazards affecting operations",
+      "page": 86,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Climate transition investment and technology readiness",
+      "page": 86,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Insufficient supportive climate and energy policies",
+      "page": 86,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Climate-related harm to biodiversity and ecosystems",
+      "page": 72,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Non-recyclable turbine materials and end-of-life waste",
+      "page": 72,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Environmental impacts from raw-material extraction",
+      "page": 72,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Waste generation in own operations",
+      "page": 72,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Health and safety incidents involving own workforce",
+      "page": 73,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Health and safety incidents involving supply-chain workers",
+      "page": 73,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Health and safety incidents involving contractors",
+      "page": 73,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Potential forced or child labour in the supply chain",
+      "page": 73,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Community displacement and economic impacts from land use",
+      "page": 74,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Failure to respect Indigenous Peoples\u2019 land rights and consent",
+      "page": 74,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Cyber incidents affecting wind farms and Vestas operations",
+      "page": 74,
+      "reason": "FP_UNMATCHED"
+    },
+    {
+      "title": "Cyber incidents disrupting power plants and electricity supply",
+      "page": 118,
+      "reason": "FP_UNMATCHED"
+    }
+  ]
+}

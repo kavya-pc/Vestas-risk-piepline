@@ -1,0 +1,162 @@
+{
+  "deterministic": {
+    "input_file": "outputs/vestas_2025_risks.json",
+    "expected_count": 10,
+    "predicted_count": 10,
+    "tp": 10,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "forbidden_hits": [],
+    "missed_ids": [],
+    "strict_category_acc": 0.8,
+    "acceptable_category_acc": 1.0,
+    "exact_page_acc": 0.9,
+    "abstention_acc": 1.0,
+    "avg_mitigation_kw_recall": 0.73,
+    "quote_grounding_rate": 1.0,
+    "tp_details": [
+      {
+        "id": "RISK-01",
+        "pred_title": "Geopolitics and regulatory framework",
+        "pred_page": 51,
+        "expected_page": 51,
+        "exact_page_ok": true,
+        "strict_category_ok": false,
+        "acceptable_category_ok": true,
+        "abstention_ok": null,
+        "kw_recall": 0.8,
+        "quote_ok": true
+      },
+      {
+        "id": "RISK-02",
+        "pred_title": "Project execution",
+        "pred_page": 51,
+        "expected_page": 51,
+        "exact_page_ok": true,
+        "strict_category_ok": true,
+        "acceptable_category_ok": true,
+        "abstention_ok": null,
+        "kw_recall": 1.0,
+        "quote_ok": true
+      },
+      {
+        "id": "RISK-03",
+        "pred_title": "Cyber attacks",
+        "pred_page": 51,
+        "expected_page": 51,
+        "exact_page_ok": true,
+        "strict_category_ok": true,
+        "acceptable_category_ok": true,
+        "abstention_ok": null,
+        "kw_recall": 1.0,
+        "quote_ok": true
+      },
+      {
+        "id": "RISK-04",
+        "pred_title": "Carbon taxes and tariffs",
+        "pred_page": 71,
+        "expected_page": 71,
+        "exact_page_ok": true,
+        "strict_category_ok": false,
+        "acceptable_category_ok": true,
+        "abstention_ok": null,
+        "kw_recall": 0.25,
+        "quote_ok": true
+      },
+      {
+        "id": "RISK-05",
+        "pred_title": "Cost implication of injuries in own workforce",
+        "pred_page": 73,
+        "expected_page": 72,
+        "exact_page_ok": false,
+        "strict_category_ok": true,
+        "acceptable_category_ok": true,
+        "abstention_ok": true,
+        "kw_recall": null,
+        "quote_ok": true
+      },
+      {
+        "id": "RISK-06",
+        "pred_title": "Cost implications of injuries to contractors and sub-contractors",
+        "pred_page": 73,
+        "expected_page": 73,
+        "exact_page_ok": true,
+        "strict_category_ok": true,
+        "acceptable_category_ok": true,
+        "abstention_ok": true,
+        "kw_recall": null,
+        "quote_ok": true
+      },
+      {
+        "id": "RISK-07",
+        "pred_title": "Fines related to forced or child labour",
+        "pred_page": 73,
+        "expected_page": 73,
+        "exact_page_ok": true,
+        "strict_category_ok": true,
+        "acceptable_category_ok": true,
+        "abstention_ok": true,
+        "kw_recall": null,
+        "quote_ok": true
+      },
+      {
+        "id": "RISK-08",
+        "pred_title": "Insufficient market conditions",
+        "pred_page": 74,
+        "expected_page": 74,
+        "exact_page_ok": true,
+        "strict_category_ok": true,
+        "acceptable_category_ok": true,
+        "abstention_ok": true,
+        "kw_recall": null,
+        "quote_ok": true
+      },
+      {
+        "id": "RISK-09",
+        "pred_title": "Cyber security risks",
+        "pred_page": 74,
+        "expected_page": 74,
+        "exact_page_ok": true,
+        "strict_category_ok": true,
+        "acceptable_category_ok": true,
+        "abstention_ok": null,
+        "kw_recall": 0.6,
+        "quote_ok": true
+      },
+      {
+        "id": "RISK-10",
+        "pred_title": "Risk of corruption and bribery",
+        "pred_page": 74,
+        "expected_page": 74,
+        "exact_page_ok": true,
+        "strict_category_ok": true,
+        "acceptable_category_ok": true,
+        "abstention_ok": true,
+        "kw_recall": null,
+        "quote_ok": true
+      }
+    ],
+    "fp_details": []
+  },
+  "llm_judge": {
+    "groundedness_score": 3,
+    "fairness_score": 4,
+    "mitigation_enrichment_score": 3,
+    "hallucinations_found": [
+      "The own-workforce injury risk is assigned to page 73; the golden reference places it on page 72.",
+      "The insufficient-market-conditions risk is assigned to section G1 Business Conduct; the reference places it under material risks on page 74, not G1 Business Conduct.",
+      "The cyber-risk mitigation cites page 118 for controls, but the reference specifies a CISO-led four-pillar strategy, ISA/IEC 62443, and the Cyber Security Services Framework; the generated output omits these details and describes some controls more generically.",
+      "The carbon-tariff mitigation enrichment omits reference-specified SBTi-validated Scope 1\u20133 targets, 100% renewable electricity, and SAF usage. Its claims about a climate transition plan and supplier emissions work are not substantiated in the supplied golden reference.",
+      "Several source quotes are not the golden reference's listed verbatim quotes: the geopolitics quote and both cyber-attacks quotes are different, including quotes about mitigation or incident outcomes rather than the specified risk statements.",
+      "The project-execution description adds production ramp-up delays and quality-control issues, which are not specified in the golden description.",
+      "The cyber-attack description adds disruption to customer operations; the reference instead identifies energy-generation disruption, outages or physical damage, and financial and reputational loss.",
+      "The contractors' injury description omits the reference's possible regulatory penalties and reputational damage; this is an omission rather than an unsupported claim.",
+      "The corruption-risk description says the table identifies a financially material risk, while the golden reference says no material financial impact occurred in 2025, though violations could cause penalties and financial harm."
+    ],
+    "notes": "Most of the ten expected risks are present with broadly appropriate categories and risk descriptions, and no forbidden positive-opportunity or immaterial items are extracted. The main grounding problems are incorrect page/section attribution, non-verbatim or mismatched quotes, and unsupported or incomplete mitigation details. Cross-page enrichment is present for climate and cyber, but is incomplete and not consistently aligned with the specified mitigation content.",
+    "overall_pass": false
+  }
+}

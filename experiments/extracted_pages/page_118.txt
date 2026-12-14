@@ -1,0 +1,153 @@
+  G1 – Entity-specific 
+Cyber security
+SBM-3 
+Impacts, risks,  
+and opportunities
+	 Cyber security incidents (entity-specific)
+Type of impact: Potential, negative impact
+Location in the value chain: Downstream
+Time horizon: Short, medium-, and long- term 
+Nature of activity: Indirect through business relationships 
+with direct impact on society and customers
+Description: The potential impact of a cyber security incident 
+was added to our reporting scope since the previous reporting 
+period. The impact is to be understood as the disruption of 
+Vestas’ ability to control power plants, which directly impacts 
+customers, and, ultimately, society. The primary risk arises 
+from politically or financially motivated threat actors seeking 
+to trigger power outages. Since customers may face contractual 
+obligations to supply power to the grid, this creates indirect 
+consequences for electricity consumers through potential out-
+ages or higher electricity prices.  
+Geopolitical tensions amplify the risk of cyber security incidents, 
+as Vestas represents a potential target for actors seeking to 
+impact our customers and power producers.
+	 Cyber security risks (entity-specific)
+Type of impact: Risk
+Location in the value chain: Upstream, Own operations, 
+downstream
+Time horizon: Short, medium-, and long- term
+Description: Our digitally connected and geographically dis-
+persed wind turbines are essential to deliver sustainable energy 
+but also represent potential targets for cyber-attacks. Such in-
+cidents could disrupt energy production and cause outages. 
+For Vestas, a successful cyber-attack could interrupt operations, 
+erode partner trust, and cause significant financial losses. 
+Since this risk is closely tied to our business model, we conti-
+nuously work to strengthen industry resilience by contributing 
+to open-source initiatives that standardise cyber risk quantifi-
+cation, ensuring consistent and customer-specific mitigation 
+strategies. Over the past three years, we have increased in-
+vestment in cyber security across R&D, service, and digital 
+infrastructure to ensure we contribute to energy security and 
+empower customers to better manage their own cyber risks.
+IRO-1  
+Cyber Risk Management 
+Strategy
+In response to rising digital threats and geopolitical instability, 
+cyber resilience is a key pillar of Vestas’ commitment to energy 
+security and financial robustness. To remain a trusted partner 
+in the energy transition, Vestas engages in shaping cyber leg-
+islation by sharing expertise and knowledge in international 
+organisations and integrates cyber risk management into its 
+broader value creation strategy – protecting stakeholders 
+while enhancing customer, investor, and societal confidence. 
+The Vestas approach is inspired by ISO 31000 and quantifies 
+the impact of potential threats by evaluating vulnerabilities 
+across key stakeholder domains. 
+Launched in 2024, the Cyber Risk Management Strategy ap-
+plies enterprise-wide, ensuring cyber risks are systematically 
+identified, assessed, communicated, and mitigated at the ap-
+propriate organisational levels. It enables stakeholders to prio- 
+ritise actions effectively, supporting customers in protecting 
+their assets while avoiding both over- and under-investment in 
+cyber security.
+Four pillars of risk management 
+The strategy is structured around four distinct domains of 
+responsibility:
+•	 Strategic cyber risk management – safeguarding Vestas’ 
+strategic objectives.
+•	 Customer cyber risk management – protecting energy 
+solutions delivered to customers.
+•	 Manufacturing cyber risk management – securing each 
+manufacturing facility.
+•	 Operational cyber risk management – managing risks 
+across digital systems and services.
+Each domain defines clear responsibilities and tasks, enabling 
+continuous oversight and actionable insights into cyber risks 
+across power production sites, manufacturing facilities, digital 
+infrastructure, and strategic initiatives.
+Through this structured framework, Vestas strengthens cyber 
+resilience, ensuring secure renewable energy production and 
+reinforcing trust with customers, partners, and society. 
+The strategic approach remains consistent with previous 
+years and is supported by documented methodologies refe- 
+rencing relevant scientific bodies. This includes topics such as 
+threat intelligence, economics, and cyberattack path analysis 
+methods. These scientific bodies support the assessment of 
+valid factors that are applicable to the model for cyber risk 
+quantification. The risk quantification model is documented, 
+and reference the relevant scientific bodies at play, which in-
+cludes threat intelligence, economics, and cyber-attack path 
+analysis methods.
+MDR-P  
+Policies
+Cyber risks are addressed throughout the Vestas organisation 
+in line with best practice frameworks and insights gained from 
+key stakeholders such as customers and investors. The Chief 
+Information Security Officer (CISO) defines strategic direction, 
+supports various parts of the organisation, and issues guidance 
+in adherence to frameworks and relevant standards. The CISO 
+operates under the strategic oversight of Vestas’ executive 
+leadership and established governance bodies. In this way,  
+the most senior level accountable for the realisation of the  
+Cyber Risk Management Strategy is a member of the Executive 
+Management Team.
+MDR-A 
+Actions and resources
+To manage the potential risks of cyber security incidents and 
+the financial risk connected with our business model, our key 
+actions and resources are mainly dedicated to developing our 
+risk management capabilities and promoting cyber security to 
+build trust and long-term value for our stakeholders. 
+Cyber Security Services Framework 
+In 2025, Vestas continued to strengthen its cyber risk manage- 
+ment programme to help customers protect their energy pro-
+duction assets from cyber threats. Our Cyber Security Services 
+Framework provides a long- term quantitative foundation for 
+understanding and managing cyber risks. This allows customers 
+to make informed decisions by assessing the potential impact 
+of cyber incidents in terms of economic losses, and the impacts 
+on the societies in which they operate.
+In 2025, we onboarded several new customers to this initiative, 
+aiming to provide all Vestas customers with a clear overview of 
+their cyber risk exposure. This empowers them to make informed 
+and transparent decisions to address potential cyber threats.
+Promotion of cyber security
+At Vestas, cyber security is at the core of delivering secure and 
+reliable energy solutions. We continuously invest in advanced ca-
+pabilities to protect our operations, our customers, and society:
+•	 Built-in security standards – All Vestas technologies are 
+developed to meet the criteria of ISA/IEC 62443 Series of 
+Cyber security Requirements1, ensuring robust security 
+across our entire energy solutions portfolio.
+•	 Internal Security Operations Centre – Provides a real-time 
+overview of Vestas’ global digital infrastructure, enabling 
+rapid detection and response to cyber threats across 
+Vestas’ operations.
+•	 Customer-focused Security Operations Centre – Dedicated 
+to monitoring of serviced customer power plants, ensuring 
+swift identification and response to cyber incidents in 
+operational environments.
+•	 Cyber Academy – Equips every Vestas employee with 
+tailored training to reduce attack surfaces, detect threats, 
+and respond effectively – building a resilient, security-
+aware culture across the organisation. 
+1	 The World’s Only Consensus-Based Automation and Control Systems 
+Cyber security Standards, International Society Automation (ISA).
+118
+Vestas Annual Report 2025
+Sustainability statement
+Financial statements
+Auditor and management statements
+Our business

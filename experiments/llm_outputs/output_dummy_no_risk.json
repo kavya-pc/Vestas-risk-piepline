@@ -1,0 +1,16 @@
+{
+  "company": "NordWind Energy Group",
+  "sector": "Renewable energy",
+  "report_year": 2025,
+  "pipeline_version": "Not stated in ingested scope",
+  "model_name": "gpt-6-luna",
+  "extracted_at": "Not stated in ingested scope",
+  "telemetry": {
+    "test_type": "dummy_no_risk",
+    "prompt_tokens": 1257,
+    "completion_tokens": 84,
+    "elapsed_seconds": 1.96,
+    "estimated_cost_usd": 0.000168
+  },
+  "risks": []
+}

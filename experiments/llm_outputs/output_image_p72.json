@@ -1,0 +1,17 @@
+{
+  "company": "Vestas",
+  "sector": "Not stated in ingested scope",
+  "report_year": 2025,
+  "pipeline_version": "Not stated in ingested scope",
+  "model_name": "gpt-6-luna",
+  "extracted_at": "Not stated in ingested scope",
+  "telemetry": {
+    "test_page": 72,
+    "dpi": 150,
+    "prompt_tokens": 3623,
+    "completion_tokens": 211,
+    "elapsed_seconds": 11.39,
+    "estimated_cost_usd": 0.000468
+  },
+  "risks": []
+}

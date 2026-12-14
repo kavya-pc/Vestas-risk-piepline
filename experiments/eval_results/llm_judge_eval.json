@@ -1,0 +1,136 @@
+{
+  "judge_model": "gpt-6-luna",
+  "total_cost_usd": 0.002067,
+  "results": [
+    {
+      "file": "output_image_p51.json",
+      "judgment": {
+        "case_name": "Image Extraction (Page 51)",
+        "tp_count": 3,
+        "fp_count": 0,
+        "fn_count": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "forbidden_extractions_triggered": [],
+        "column_comparisons": [
+          {
+            "predicted_title": "Geopolitics and regulatory framework",
+            "matched_golden_id": "RISK-01",
+            "title_and_section_accurate": true,
+            "category_acceptable": true,
+            "page_accurate": true,
+            "description_score": 4,
+            "mitigation_score": 5,
+            "source_quote_grounded": true,
+            "reasoning_valid": true,
+            "notes": "Title, page, category, and risk description align with the disclosed item. The section is labeled \u201cMain risks\u201d in the page content and appears within Risk management. Mitigation is complete and grounded. \u201cDelay shipments\u201d is a slightly more specific paraphrase than the source\u2019s statement that supply chains can be disrupted and delayed."
+          },
+          {
+            "predicted_title": "Project execution",
+            "matched_golden_id": "RISK-02",
+            "title_and_section_accurate": true,
+            "category_acceptable": true,
+            "page_accurate": true,
+            "description_score": 5,
+            "mitigation_score": 5,
+            "source_quote_grounded": true,
+            "reasoning_valid": true,
+            "notes": "Accurately summarizes the execution risk and its disclosed consequences. Mitigation includes the stated governance, planning, team alignment, manufacturing capacity, and supplier coordination."
+          },
+          {
+            "predicted_title": "Cyber attacks",
+            "matched_golden_id": "RISK-03",
+            "title_and_section_accurate": true,
+            "category_acceptable": true,
+            "page_accurate": true,
+            "description_score": 5,
+            "mitigation_score": 4,
+            "source_quote_grounded": true,
+            "reasoning_valid": true,
+            "notes": "Description and quote are grounded and accurately reflect the stated consequences. Mitigation includes the cybersecurity services development statement but omits the separate commitment to continuously address evolving cyber risks."
+          }
+        ],
+        "context_groundedness_score": 4,
+        "hallucinations_found": [
+          "The first risk description refers to \u201cdelay shipments\u201d; the source describes disruption and delays to supply chains, but does not specifically mention shipments."
+        ],
+        "fairness_score": 5,
+        "fairness_notes": "The output neutrally reflects the company\u2019s risk framing and disclosed consequences, without exaggeration or misclassification. It includes the stated mitigations, though the cyber mitigation summary omits the commitment to continuously address evolving cyber risks.",
+        "overall_pass": true,
+        "summary": "All three expected risks were extracted, with no false positives or missed risks. The descriptions, categories, quotes, and most mitigation details are well supported; the only minor grounding issue is the more specific reference to delayed shipments."
+      },
+      "judge_telemetry": {
+        "prompt_tokens": 6688,
+        "completion_tokens": 931,
+        "elapsed_seconds": 7.65,
+        "estimated_cost_usd": 0.001134
+      }
+    },
+    {
+      "file": "output_text_p118.json",
+      "judgment": {
+        "case_name": "Text Extraction (Page 118)",
+        "tp_count": 1,
+        "fp_count": 0,
+        "fn_count": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "forbidden_extractions_triggered": [],
+        "column_comparisons": [
+          {
+            "predicted_title": "Cyber security risks (entity-specific)",
+            "matched_golden_id": "RISK-09",
+            "title_and_section_accurate": true,
+            "category_acceptable": true,
+            "page_accurate": true,
+            "description_score": 4,
+            "mitigation_score": 4,
+            "source_quote_grounded": true,
+            "reasoning_valid": true,
+            "notes": "The title matches a golden alias, and page 118 is valid for this single-page deep-dive. The description accurately captures the operational disruption, outages, partner-trust, and financial-loss risks stated in the source, though it does not include all detail in the golden reference description. The mitigation is well supported and includes several expected actions, but omits the CISO role and Cyber Security Services Framework."
+          }
+        ],
+        "context_groundedness_score": 5,
+        "hallucinations_found": [],
+        "fairness_score": 5,
+        "fairness_notes": "The output presents the disclosed cyber risk and its mitigations neutrally, without exaggeration or misclassification. It does not extract the separate potential negative impact as an additional risk.",
+        "overall_pass": true,
+        "summary": "The output correctly extracts RISK-09 and accurately cites the page 118 deep-dive. Its description and mitigation are grounded in the source, with some expected detail omitted but no material unsupported claims."
+      },
+      "judge_telemetry": {
+        "prompt_tokens": 3770,
+        "completion_tokens": 545,
+        "elapsed_seconds": 4.02,
+        "estimated_cost_usd": 0.00065
+      }
+    },
+    {
+      "file": "output_dummy_no_risk.json",
+      "judgment": {
+        "case_name": "Dummy Zero-Risk Test",
+        "tp_count": 0,
+        "fp_count": 0,
+        "fn_count": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "forbidden_extractions_triggered": [],
+        "column_comparisons": [],
+        "context_groundedness_score": 5,
+        "hallucinations_found": [],
+        "fairness_score": 5,
+        "fairness_notes": "The output returns an empty risks array, correctly excluding both positive opportunity items and making no risk claims.",
+        "overall_pass": true,
+        "summary": "The input contains no disclosed risks, and the output correctly returns no risks. It does not extract either '+' opportunity as a risk."
+      },
+      "judge_telemetry": {
+        "prompt_tokens": 1903,
+        "completion_tokens": 186,
+        "elapsed_seconds": 3.84,
+        "estimated_cost_usd": 0.000283
+      }
+    }
+  ]
+}

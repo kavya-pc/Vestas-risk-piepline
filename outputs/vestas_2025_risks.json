@@ -1,0 +1,142 @@
+{
+  "company": "Vestas Wind Systems A/S",
+  "sector": "Renewable Energy",
+  "report_year": 2025,
+  "pipeline_version": "v1.0",
+  "model_name": "gpt-6-luna",
+  "extracted_at": "2026-12-14T15:34:53.298334+00:00",
+  "telemetry": {
+    "ingested_pages": [
+      50,
+      51,
+      71,
+      72,
+      73,
+      74,
+      85,
+      86,
+      87,
+      118
+    ],
+    "vlm_pages": [
+      71,
+      72,
+      73,
+      74
+    ],
+    "text_pages": [
+      50,
+      51,
+      85,
+      86,
+      87,
+      118
+    ],
+    "prompt_tokens": 19426,
+    "completion_tokens": 2261,
+    "elapsed_seconds": 17.63,
+    "estimated_cost_usd": 0.003073
+  },
+  "risks": [
+    {
+      "reasoning": "This is disclosed as a principal enterprise risk, with potential cost, market-volume, and competitiveness effects; it is a market risk [Page 51].",
+      "title": "Geopolitics and regulatory framework",
+      "description": "Geopolitical tensions, trade restrictions, and shifting industrial policies may disrupt and delay supply chains and increase costs. These developments may weaken project economics, reduce market volumes, and challenge Vestas’ cost efficiency and competitiveness.",
+      "category": "market",
+      "section": "Risk management – Main risks",
+      "page": 51,
+      "mitigation_action": "Continuously monitor global developments; maintain a global and regionalised manufacturing footprint; conduct proactive advocacy; and use commercial discipline, indexation, and financial hedging strategies.",
+      "source_quote": "We manage geopolitical risks by continuously monitoring global developments and implementing appropriate mitigations."
+    },
+    {
+      "reasoning": "This is disclosed as a principal enterprise risk, and the stated potential impacts include delivery delays, cost overruns, and margin erosion [Page 51].",
+      "title": "Project execution",
+      "description": "Complex projects, particularly growing offshore projects, may be affected by production ramp-up delays, quality-control issues, supply-chain disruption, and logistical or standardisation constraints. Execution challenges can cause delivery delays, cost overruns, margin erosion, disputes, and reputational damage.",
+      "category": "operational",
+      "section": "Risk management – Main risks",
+      "page": 51,
+      "mitigation_action": "Use project governance and enhanced planning functions; maintain continuous alignment between commercial and delivery teams; invest in scalable manufacturing capacity; and coordinate closely with suppliers to secure timely component availability.",
+      "source_quote": "We mitigate execution risks through project governance, enhanced planning functions, and continuous alignment between commercial and delivery teams."
+    },
+    {
+      "reasoning": "This is disclosed as a principal enterprise risk, with potential operational disruption, economic loss, and reputational damage [Page 51]. Its corresponding financially material cyber-risk entry is also disclosed on the IRO table [Page 74].",
+      "title": "Cyber attacks",
+      "description": "Vestas’ digital and other critical assets, including its energy solutions and infrastructure, are potential targets for evolving cyber threats. A successful attack could disrupt energy production or customer operations and cause economic loss and reputational damage.",
+      "category": "cyber",
+      "section": "Risk management – Main risks",
+      "page": 51,
+      "mitigation_action": "Vestas states that it continuously addresses evolving cyber risks and is developing cyber security services to help customers manage cyber risks, meet industry requirements and standards, and uphold their responsibilities. Further controls described for the related cyber risk include an enterprise-wide Cyber Risk Management Strategy, built-in security standards, internal and customer-focused Security Operations Centres, and employee training through the Cyber Academy [Page 118].",
+      "source_quote": "During 2025, our cyber security efforts were effective and no critical cyber security incidents took place."
+    },
+    {
+      "reasoning": "The financial risks or opportunities column identifies this item with the downward-arrow risk icon and describes a financial transition risk [Page 71].",
+      "title": "Carbon taxes and tariffs",
+      "description": "High carbon taxes and tariffs may raise the cost of greenhouse-gas-intensive materials such as steel, increasing the cost of producing wind turbines. If Vestas cannot pass these costs along its value chain or transition to low-carbon alternatives quickly enough, its cost base may be affected.",
+      "category": "regulatory",
+      "section": "E1 Climate Change",
+      "page": 71,
+      "mitigation_action": "Vestas has set GHG-reduction targets and implemented a climate transition plan, including working with suppliers to reduce supply-chain emissions and commercialising low-emission steel. In 2025, it received orders for more than 22,000 tonnes of low-emission steel and stated it is working with value-chain partners to increase adoption [Pages 85–87].",
+      "source_quote": "High carbon taxes and tariffs increase the price of GHG intense materials such as steel, increasing the overall cost to produce wind turbines."
+    },
+    {
+      "reasoning": "The financial risks or opportunities column marks this as a risk with the downward-arrow icon and states that potential workforce injuries may create financial costs [Page 73].",
+      "title": "Cost implication of injuries in own workforce",
+      "description": "Potential injuries among Vestas’ own workforce may lead to delays and lost work hours. Compensation costs may also result, creating a financial risk.",
+      "category": "health_safety",
+      "section": "S1 Own Workforce",
+      "page": 73,
+      "mitigation_action": "Not stated in ingested scope",
+      "source_quote": "Potential injuries leading to delays, lost work hours and compensation costs pose a financial risk."
+    },
+    {
+      "reasoning": "The financial risks or opportunities column marks this item with the downward-arrow risk icon and describes financial consequences from injuries to contractors and sub-contractors [Page 73].",
+      "title": "Cost implications of injuries to contractors and sub-contractors",
+      "description": "Potential injuries to contractors and sub-contractors may lead to delays and lost work hours. Compensation costs may also result, posing a financial risk to Vestas.",
+      "category": "health_safety",
+      "section": "S2 Workers in the value chain",
+      "page": 73,
+      "mitigation_action": "Not stated in ingested scope",
+      "source_quote": "Potential injuries to value chain workers leading to delays, lost work hours and compensation costs pose a risk."
+    },
+    {
+      "reasoning": "The financial risks or opportunities column identifies this item with the downward-arrow risk icon and states that fines related to forced or child labour constitute a potential risk [Page 73].",
+      "title": "Fines related to forced or child labour",
+      "description": "Vestas’ global supplier network, combined with the risk of child and forced labour, is stated to create a potential financial risk through related fines. The described exposure is upstream in the value chain.",
+      "category": "supply_chain",
+      "section": "S2 Workers in the value chain",
+      "page": 73,
+      "mitigation_action": "Not stated in ingested scope",
+      "source_quote": "Vestas’ global network of suppliers combined with the risk of fines related to child and forced labour constitute a potential risk."
+    },
+    {
+      "reasoning": "The financial risks or opportunities column marks this item with the downward-arrow risk icon and says inadequate grid expansion, auction design, and permitting could affect costs, investment, and deployment viability [Page 74].",
+      "title": "Insufficient market conditions",
+      "description": "Inadequate grid expansion, ineffective auction design, and permit delays could increase costs and hinder investment. These conditions may also reduce the viability of wind deployment.",
+      "category": "market",
+      "section": "G1 Business Conduct",
+      "page": 74,
+      "mitigation_action": "Not stated in ingested scope",
+      "source_quote": "Inadequate grid expansion, ineffective auction design and permit delays could increase costs, hinder investments, and reduce the viability of wind deployment."
+    },
+    {
+      "reasoning": "The financial risks or opportunities column identifies this item with the downward-arrow risk icon and describes operational, intellectual-property, and legal-liability exposure [Page 74]. Further controls for this same ESRS cyber risk are stated in the cyber-security deep dive [Page 118].",
+      "title": "Cyber security risks",
+      "description": "Cyber attacks might disrupt business operations, expose intellectual property, or cause legal liability. The related disclosure explains that attacks on digitally connected wind turbines could disrupt energy production, interrupt operations, erode partner trust, and cause significant financial losses.",
+      "category": "cyber",
+      "section": "G1 Business Conduct",
+      "page": 74,
+      "mitigation_action": "Vestas’ enterprise-wide Cyber Risk Management Strategy systematically identifies, assesses, communicates, and mitigates cyber risks. Stated controls include built-in security standards for technologies, an internal Security Operations Centre, a customer-focused Security Operations Centre, and Cyber Academy training for employees [Page 118].",
+      "source_quote": "Cyber attacks might disrupt business operations, expose intellectual property, or cause legal liability."
+    },
+    {
+      "reasoning": "The financial risks or opportunities column marks this item with the downward-arrow risk icon and states that Vestas’ global presence increases its exposure to corruption and bribery [Page 74].",
+      "title": "Risk of corruption and bribery",
+      "description": "Vestas’ global presence presents an increased risk of exposure to corruption and bribery. The table identifies this as a financially material risk in own operations.",
+      "category": "governance_compliance",
+      "section": "G1 Business Conduct",
+      "page": 74,
+      "mitigation_action": "Not stated in ingested scope",
+      "source_quote": "Vestas’ global presence presents an increased risk of exposure to corruption and bribery."
+    }
+  ]
+}
